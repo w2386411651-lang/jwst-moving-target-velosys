@@ -1,0 +1,9 @@
+cid,url,etag,bytes,sha256
+01250-o002,https://stpubdata.s3.amazonaws.com/jwst/public/jw01250/L3/t/o002/jw01250-o002_t001_nirspec_g395h-f290lp_s3d.fits,773f457e3a9e0110614c11acf26a62fa-3,150249600,1f3b1e09a8f83c19f6cb31c8853ca3f43b2e3e31f0fb7c4d4a7214f7ee2c3418
+04023-o001,https://stpubdata.s3.amazonaws.com/jwst/public/jw04023/L3/t/o001/jw04023-o001_t001_nirspec_g395h-f290lp_s3d.fits,efb74b2ca5310fb6244b8e34047eda24-3,156381120,c6cbea139539e8ee2b9f624dc6721ab2ee7cec4a3c745ae3fbeca2e2b7c765d1
+04023-o002,https://stpubdata.s3.amazonaws.com/jwst/public/jw04023/L3/t/o002/jw04023-o002_t001_nirspec_g395h-f290lp_s3d.fits,a9f068c8c6a2a617eab1cfa2a65b98db-4,174985920,170d0ddf834f1063849c2a424743c272322ad55862a5e847fce582f4cb243838
+04023-o003,https://stpubdata.s3.amazonaws.com/jwst/public/jw04023/L3/t/o003/jw04023-o003_t001_nirspec_g395h-f290lp_s3d.fits,3701d1e26be89d05ed4e5146ca87dfb7-4,168626880,0f3db5497f7bcdb7c3dcf6c041ddfd2196e834788f034e610d774c9f4e57746f
+09230-o001,https://stpubdata.s3.amazonaws.com/jwst/public/jw09230/L3/t/o001/jw09230-o001_t001_nirspec_g395h-f290lp_s3d.fits,952c437d08034919674dfb8b3fad35ea-4,174985920,ede39d88bbcc86a83477bebef188a1d8c15b5ba3194e7da5e2d35efd5dab38b3
+09230-o002,https://stpubdata.s3.amazonaws.com/jwst/public/jw09230/L3/t/o002/jw09230-o002_t001_nirspec_g395h-f290lp_s3d.fits,dfb235dbd3171950c22dbd947df48d0e-4,168626880,d24e9dcd13e4a2dc1e520d9d45828e7625c3a24b2c17fbcda443b104d203cce2
+09230-o003,https://stpubdata.s3.amazonaws.com/jwst/public/jw09230/L3/t/o003/jw09230-o003_t001_nirspec_g395h-f290lp_s3d.fits,6862eae1396eef43cdb32106fa2fb97f-4,174985920,01434630cd5fb47fb9887e8e0ca9ab3167eca5df7809af4c74c6c3c30915cbb1
+09230-o004,https://stpubdata.s3.amazonaws.com/jwst/public/jw09230/L3/t/o004/jw09230-o004_t001_nirspec_g395h-f290lp_s3d.fits,4fbb685becd56f65dd3453c7f616213e-4,168626880,131097d6f167899622e975dbb50583154c2284d32ca89f75b68cbb4404df95a0
